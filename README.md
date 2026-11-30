@@ -74,7 +74,7 @@ This is one run of each, not a benchmark.
 **Claude Code**, as a plugin:
 
 ```bash
-/plugin marketplace add ilien-dev/kothar
+/plugin marketplace add illien-dev/kothar
 /plugin install kothar@kothar
 ```
 
@@ -85,7 +85,7 @@ Then ask your agent for a logo, or type `/kothar:kothar`.
 From your project's folder:
 
 ```bash
-npx skills add ilien-dev/kothar
+npx skills add illien-dev/kothar
 ```
 
 The installer finds the agents you have and lets you choose where to install it. Add `-g` to have it in every project. It needs Node 22.20 or later.

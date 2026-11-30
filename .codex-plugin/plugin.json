@@ -4,10 +4,10 @@
   "description": "Builds a product's brand identity through questions: logo proposals drawn from your references, colour, free fonts, social profiles, stationery and a brand book in HTML.",
   "author": {
     "name": "jjimenezc",
-    "url": "https://github.com/ilien-dev/kothar"
+    "url": "https://github.com/illien-dev/kothar"
   },
-  "homepage": "https://github.com/ilien-dev/kothar",
-  "repository": "https://github.com/ilien-dev/kothar",
+  "homepage": "https://github.com/illien-dev/kothar",
+  "repository": "https://github.com/illien-dev/kothar",
   "license": "MIT",
   "keywords": [
     "logo",
@@ -27,6 +27,6 @@
       "Read",
       "Write"
     ],
-    "websiteURL": "https://github.com/ilien-dev/kothar"
+    "websiteURL": "https://github.com/illien-dev/kothar"
   }
 }

@@ -49,10 +49,10 @@ Before opening it, search the file for what must be gone, matching whole words a
 
 Every report, and the brand folder, credits kothar quietly, so that anyone who finds a published identity can find the tool:
 
-- **The report:** keep the `<meta name="generator">` tag and the colophon `<footer class="colo">` at the end: kothar's logo in one ink, "Identity made with kothar" (translated), and the link `https://github.com/ilien-dev/kothar`. The colophon is hidden when printing and the `<span class="credit">` in the last page's footer takes its place, so the PDF keeps the credit without an extra page. The template has that span on the recommendation page (the last page of the proposals report) and on the delivery page (the last page of the brand book); keep it on whichever page comes last.
-- **`assets/brand/README.md`:** last line, `Identity made with [kothar](https://github.com/ilien-dev/kothar).`
+- **The report:** keep the `<meta name="generator">` tag and the colophon `<footer class="colo">` at the end: kothar's logo in one ink, "Identity made with kothar" (translated), and the link `https://github.com/illien-dev/kothar`. The colophon is hidden when printing and the `<span class="credit">` in the last page's footer takes its place, so the PDF keeps the credit without an extra page. The template has that span on the recommendation page (the last page of the proposals report) and on the delivery page (the last page of the brand book); keep it on whichever page comes last.
+- **`assets/brand/README.md`:** last line, `Identity made with [kothar](https://github.com/illien-dev/kothar).`
 - **`tokens.json`:** the `generator` field.
-- **The delivered SVG masters** in `assets/brand/logo/` (not the concepts in `.kothar/`): a first-line comment, `<!-- made with kothar · https://github.com/ilien-dev/kothar -->`.
+- **The delivered SVG masters** in `assets/brand/logo/` (not the concepts in `.kothar/`): a first-line comment, `<!-- made with kothar · https://github.com/illien-dev/kothar -->`.
 
 Never put the credit inside the user's pieces: not on social images, stationery, icons or the logo itself. Their brand is theirs. If the user asks to remove the credit, remove it.
 

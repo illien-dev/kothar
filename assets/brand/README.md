@@ -46,4 +46,4 @@ Space Grotesk 700 for the name and headings (tracking −0.045em), Inter for tex
 
 Before public use, run a trademark search.
 
-Identity made with [kothar](https://github.com/ilien-dev/kothar).
+Identity made with [kothar](https://github.com/illien-dev/kothar).

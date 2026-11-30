@@ -1,6 +1,6 @@
 {
   "name": "kothar",
-  "repo": "ilien-dev/kothar",
+  "repo": "illien-dev/kothar",
   "defaultBranch": "main",
   "purpose": "builds a product's brand identity through questions in the conversation: logo proposals drawn from the user's references, colour, free fonts, the pieces the user selects (social profiles, stationery, an animated logo) and a brand book in HTML.",
   "shipped": [

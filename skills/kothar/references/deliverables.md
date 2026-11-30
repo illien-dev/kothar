@@ -35,7 +35,7 @@ assets/brand/
     "colors": { "brand": "#C4F03A", "onBrand": "#151515", "ink": "#151515", "paper": "#F4F4F2" },
     "fonts": { "name": { "family": "Space Grotesk", "weight": 700, "tracking": "-0.045em" },
                "text": { "family": "Inter" }, "mono": { "family": "JetBrains Mono" } },
-    "generator": "kothar · https://github.com/ilien-dev/kothar" }
+    "generator": "kothar · https://github.com/illien-dev/kothar" }
   ```
 - **`README.md`:** what each file is for, the colours with their contrast, the minimum sizes, the clear space, which version goes on which ground, what not to do, and on its last line the credit (`report.md`, "Credits").
 
