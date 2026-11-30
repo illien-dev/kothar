@@ -6,11 +6,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ilien-dev/kothar.git"
+    "url": "git+https://github.com/illien-dev/kothar.git"
   },
-  "homepage": "https://github.com/ilien-dev/kothar#readme",
+  "homepage": "https://github.com/illien-dev/kothar#readme",
   "bugs": {
-    "url": "https://github.com/ilien-dev/kothar/issues"
+    "url": "https://github.com/illien-dev/kothar/issues"
   },
   "keywords": [
     "logo",

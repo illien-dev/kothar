@@ -50,7 +50,7 @@ test('nothing refers to the removed command-line tool or local server', () => {
 test('the report template keeps its credit and its structure', () => {
   const html = read(join(skill, 'assets', 'report.html'));
   assert.match(html, /<meta name="generator" content="kothar/);
-  assert.match(html, /<footer class="colo">[\s\S]*https:\/\/github\.com\/ilien-dev\/kothar/);
+  assert.match(html, /<footer class="colo">[\s\S]*https:\/\/github\.com\/illien-dev\/kothar/);
   assert.match(html, /@media print\{[\s\S]*@page/);
   for (const page of ['cover', 'brief', 'concept', 'comparison', 'recommendation', 'idea', 'symbol', 'colour and type', 'lockups', 'in the product', 'social', 'stationery', 'motion and delivery']) {
     assert.ok(html.includes(`<!-- page: ${page} `), `report.html has no "${page}" page`);

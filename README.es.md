@@ -74,7 +74,7 @@ Es un intento de cada lado, no una medición.
 **Claude Code**, como plugin:
 
 ```bash
-/plugin marketplace add ilien-dev/kothar
+/plugin marketplace add illien-dev/kothar
 /plugin install kothar@kothar
 ```
 
@@ -85,7 +85,7 @@ Después pídele a tu agente un logo, o escribe `/kothar:kothar`.
 Desde la carpeta de tu proyecto:
 
 ```bash
-npx skills add ilien-dev/kothar
+npx skills add illien-dev/kothar
 ```
 
 El instalador encuentra los agentes que tienes y te deja elegir dónde instalarla. Añade `-g` para tenerla en todos tus proyectos. Necesita Node 22.20 o posterior.

@@ -6,7 +6,7 @@ that reports a bug or proposes an improvement is a contribution too.
 kothar builds a product's brand identity through questions in the conversation: logo proposals drawn from the user's references, colour, free fonts, the pieces the user selects (social profiles, stationery, an animated logo) and a brand book in HTML. **A contribution that drifts away from that purpose will be rejected**,
 however well it is made.
 
-<!-- This file is generated from .github/repo-rules.json by Nabu (https://github.com/ilien-dev/nabu).
+<!-- This file is generated from .github/repo-rules.json by Nabu (https://github.com/illien-dev/nabu).
      Project-specific notes go in .github/contributing-notes.md, which is copied below. -->
 
 ## Nothing is guaranteed
@@ -17,8 +17,8 @@ declined for its scope, its approach or the cost of maintaining it.
 
 ## Before you start
 
-- **Search first.** Look through the [pull requests](https://github.com/ilien-dev/kothar/pulls?q=is%3Apr)
-  and the [issues](https://github.com/ilien-dev/kothar/issues?q=is%3Aissue), open and closed. If someone
+- **Search first.** Look through the [pull requests](https://github.com/illien-dev/kothar/pulls?q=is%3Apr)
+  and the [issues](https://github.com/illien-dev/kothar/issues?q=is%3Aissue), open and closed. If someone
   already works on it, or it was declined, add to that conversation instead.
 - **For anything bigger than a small fix, open an issue first** and wait for an answer. It is the
   cheapest way to find out whether the change fits before you write it.
